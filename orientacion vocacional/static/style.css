@@ -1,0 +1,122 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  background: #f0f4f8;
+  color: #1f2937;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+main {
+  background: white;
+  width: 100%;
+  max-width: 580px;
+  margin: 20px;
+  padding: 32px;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* ---- Barra de progreso ---- */
+.barra {
+  height: 6px;
+  background: #e5e7eb;
+  border-radius: 99px;
+  overflow: hidden;
+  margin-bottom: 12px;
+}
+#barra-progreso {
+  height: 100%;
+  width: 0;
+  background: #2563eb;
+  transition: width 0.3s;
+}
+
+#progreso { color: #6b7280; font-size: 14px; margin: 0 0 12px; text-align: center; }
+
+#instruccion {
+  background: #eff6ff;
+  color: #1e40af;
+  font-size: 14px;
+  line-height: 1.4;
+  padding: 10px 14px;
+  border-radius: 10px;
+  margin: 0 0 20px;
+}
+
+#encabezado { color: #6b7280; font-size: 15px; margin: 0 0 6px; text-align: center; }
+
+#pregunta { font-size: 22px; margin: 0 0 22px; text-align: center; line-height: 1.3; }
+
+/* ---- Opciones ---- */
+#opciones { display: flex; flex-direction: column; gap: 8px; margin-bottom: 16px; }
+
+#opciones button {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 12px 14px;
+  font-size: 16px;
+  text-align: left;
+  border: 2px solid #d1d5db;
+  background: white;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.15s;
+}
+#opciones button .num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #f3f4f6;
+  font-weight: 600;
+  font-size: 14px;
+}
+#opciones button:hover { border-color: #2563eb; background: #eff6ff; }
+#opciones button.elegida { border-color: #2563eb; background: #dbeafe; }
+#opciones button.elegida .num { background: #2563eb; color: white; }
+
+#atras {
+  display: block;
+  margin: 0 auto;
+  border: none;
+  background: none;
+  color: #6b7280;
+  cursor: pointer;
+  font-size: 14px;
+}
+#atras:hover { color: #1f2937; }
+
+/* ---- Resultado y alerta ---- */
+#resultado, #alerta { text-align: center; }
+#resultado h2, #alerta h2 { margin-top: 0; }
+.sub { color: #6b7280; margin: 0; }
+.ganadora { font-size: 28px; font-weight: 700; color: #2563eb; margin: 6px 0 24px; }
+
+.barras { text-align: left; margin-bottom: 20px; }
+.fila { margin-bottom: 14px; }
+.etiqueta { display: flex; justify-content: space-between; font-size: 15px; margin-bottom: 4px; }
+.pista { height: 12px; background: #e5e7eb; border-radius: 99px; overflow: hidden; }
+.relleno { height: 100%; background: #2563eb; border-radius: 99px; transition: width 0.6s; }
+
+.nota { color: #6b7280; font-size: 13px; }
+
+.secundario {
+  margin-top: 8px;
+  padding: 10px 20px;
+  font-size: 15px;
+  border: 2px solid #2563eb;
+  color: #2563eb;
+  background: white;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.secundario:hover { background: #2563eb; color: white; }

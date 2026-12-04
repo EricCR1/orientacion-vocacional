@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Test Vocacional</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main>
+    <div id="test">
+      <div class="barra"><div id="barra-progreso"></div></div>
+      <p id="progreso"></p>
+      <p id="instruccion"></p>
+      <p id="encabezado"></p>
+      <h2 id="pregunta"></h2>
+      <div id="opciones"></div>
+      <button id="atras">Atrás</button>
+    </div>
+
+    <div id="alerta" hidden>
+      <h2>Revisa tus respuestas</h2>
+      <p>Parece que se te pasó alguna indicación. Vuelve a contestar el test con más calma.</p>
+      <button class="secundario" onclick="location.reload()">Volver a empezar</button>
+    </div>
+
+    <div id="resultado" hidden></div>
+  </main>
+
+  <script src="{{ url_for('static', filename='preguntas.js') }}"></script>
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
